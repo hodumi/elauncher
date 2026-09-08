@@ -64,12 +64,12 @@
 
 
 ;;;###autoload
-(defun elauncher:explorer-line ()
+(defun elauncher:explorer-read ()
   (interactive)
   (funcall (intern (completing-read "Apps: " *elauncher:defined-explorers*))))
 
 ;;;###autoload
-(defun elauncher:app-line ()
+(defun elauncher:app-read ()
   (interactive)
   (funcall (intern (completing-read "Apps: " *elauncher:defined-apps*))))
 
