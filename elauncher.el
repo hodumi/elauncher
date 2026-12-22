@@ -1,4 +1,4 @@
-;;; elauncher --- 
+;;; elauncher ---  -*- lexical-binding: t; -*- 
 
 ;; Copyright (C) 2026  
 
